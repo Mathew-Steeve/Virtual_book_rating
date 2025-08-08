@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Library</title>
+  </head>
+  <body>
+    <h1>Book Name: {{r.title}}</h1>
+    <h2>Current Rating {{r.rating}}</h2>
+  <form action="{{url_for('edit', id=r.id)}}" method="POST">
+      <label>Rating</label>
+      <input name="rating" type="text" />
+      <button type="submit">Change rating</button>
+    </form>
+  </body>
+</html>
